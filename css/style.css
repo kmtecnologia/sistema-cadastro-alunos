@@ -1,0 +1,160 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    color: #222;
+}
+
+.container {
+    width: 92%;
+    max-width: 1000px;
+    margin: 30px auto;
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 25px;
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.08);
+}
+
+.topo {
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.topo h1 {
+    color: #1d3557;
+}
+
+.rodape {
+    margin-top: 30px;
+    text-align: center;
+    color: #666;
+    font-size: 14px;
+}
+
+h2 {
+    margin-bottom: 15px;
+    color: #2a4d69;
+}
+
+p {
+    margin-bottom: 12px;
+    line-height: 1.5;
+}
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-bottom: 20px;
+}
+
+.formulario label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.formulario input[type="text"],
+.formulario input[type="number"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #bbb;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.botoes-menu,
+.botoes-acao {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.botoes-menu form,
+.botoes-acao form {
+    margin: 0;
+}
+
+button,
+.botao-link {
+    background-color: #1d3557;
+    color: white;
+    border: none;
+    padding: 12px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    text-decoration: none;
+    display: inline-block;
+    text-align: center;
+}
+
+button:hover,
+.botao-link:hover {
+    background-color: #16324a;
+}
+
+.mensagem {
+    padding: 12px;
+    border-radius: 6px;
+    margin: 15px 0;
+    font-weight: bold;
+}
+
+.sucesso {
+    background-color: #d8f3dc;
+    color: #1b4332;
+}
+
+.erro {
+    background-color: #ffd6d6;
+    color: #7f1d1d;
+}
+
+.info {
+    background-color: #dbeafe;
+    color: #1e3a8a;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+table th,
+table td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: left;
+}
+
+table th {
+    background-color: #e9ecef;
+}
+
+.lista-erros {
+    margin: 10px 0 15px 20px;
+    color: #7f1d1d;
+}
+
+.card {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 15px;
+    margin-top: 15px;
+    background-color: #fafafa;
+}
+
+.destaque {
+    font-size: 20px;
+    font-weight: bold;
+    color: #1d3557;
+    margin-top: 10px;
+}
